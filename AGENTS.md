@@ -44,3 +44,10 @@ Integration point: `BaselinkerClient.from_account(BaselinkerAccount)`; managers
 | Baselinker API reference (external) | `docs/_index.md` |
 | Client methods and error types | `src/django_baselinker/utils/client.py` |
 | Journal log types | `src/django_baselinker/models.py` (`JournalLogType`) |
+
+## Settings
+
+| Setting | Default | Purpose |
+|---------|---------|---------|
+| `API_PUBLIC_BASE_URL` | `"api"` | URL prefix of the module's public routes |
+| `BASELINKER_TIMEOUT_S` | `30` | request timeout of `BaselinkerClient` in seconds; read at import of `settings.py` |

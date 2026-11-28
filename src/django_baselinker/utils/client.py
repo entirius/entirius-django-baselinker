@@ -10,6 +10,8 @@ from json.decoder import JSONDecodeError
 import requests
 from django.conf import settings
 
+from django_baselinker import settings as baselinker_settings
+
 logger = logging.getLogger(__name__)
 
 
@@ -57,7 +59,7 @@ class BaselinkerClient:
 
     def make_request(self, method: str, params: dict):
         req_data = {"token": self.token, "method": method, "parameters": json.dumps(params)}
-        res = requests.post(self.url, req_data)
+        res = requests.post(self.url, req_data, timeout=baselinker_settings.BASELINKER_TIMEOUT_S)
         try:
             result = res.json()
         except JSONDecodeError:

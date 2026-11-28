@@ -36,6 +36,7 @@ urlpatterns = [
 ```
 
 The module has no required settings; accounts and their tokens live in the `BaselinkerAccount` model.
+`BASELINKER_TIMEOUT_S` (default `30`) is the request timeout of the API client in seconds.
 
 ## Quick start
 

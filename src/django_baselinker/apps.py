@@ -8,3 +8,5 @@ from django.apps import AppConfig
 class DjangoBaselinkerConfig(AppConfig):
     default_auto_field = "django.db.models.BigAutoField"
     name = "django_baselinker"
+    verbose_name = "BaseLinker"
+    is_volkanos = True

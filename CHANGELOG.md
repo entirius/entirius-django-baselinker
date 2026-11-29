@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 2.0.2 — 2026-11-29
 
 - The app is listed in the module registry: its AppConfig sets `is_volkanos = True`, so django-munin's
   `GET /api/munin/v2/` reports it under the key `baselinker`. Before, the registry left it out although it was
